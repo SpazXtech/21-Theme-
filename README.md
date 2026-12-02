@@ -6,6 +6,8 @@ A KDE desktop theme companion based on the installed Android21-Majin icon artwor
 
 ## Download and install
 
+Download the [Android21-Majin Theme v1.0.0 bundle](https://github.com/SpazXtech/21-Theme-/raw/refs/tags/v1.0.0/android21-majin-theme.tar.gz), or visit the [v1.0.0 release page](https://github.com/SpazXtech/21-Theme-/releases/tag/v1.0.0).
+
 Clone this repository and unpack the complete theme bundle:
 
 ```sh
