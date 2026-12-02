@@ -24,7 +24,7 @@ Choose **Android21-Majin** in Konsole’s profile menu. To make it the default, 
 
 ## System-wide font style
 
-The KDE desktop and GTK 3/4 settings use **Z003 (URW Chancery L)**, a cursive face. Fixed-width text uses **Hack Italic** so code keeps its alignment. These fonts are already installed on this system. Restart apps or sign out and back in to refresh fonts everywhere.
+The KDE desktop and GTK 3/4 settings use **Z003 (URW Chancery L)**, a cursive face. Fixed-width text uses **Hack Italic** so code keeps its alignment. Z003 (URW Chancery L) and Hack may need to be installed separately on other Linux systems. Restart apps or sign out and back in to refresh fonts everywhere.
 
 To set the KDE font family on another Plasma 6 system, run:
 
