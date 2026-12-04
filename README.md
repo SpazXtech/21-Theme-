@@ -4,6 +4,10 @@ A KDE desktop theme companion based on the installed Android21-Majin icon artwor
 
 ![Android21-Majin theme preview](preview.png)
 
+## v1.1.0: Theme and desktop pet
+
+[Download the combined upgrade](android21-majin-v1.1.0.tar.gz). It contains the existing theme plus an optional [Android 21 desktop pet](companion/README.md). If v1.0.0 is already installed, extract the bundle and run `python3 companion/pet.py` from the extracted directory. There is no need to reinstall the theme.
+
 ## Download and install
 
 Download the [Android21-Majin Theme v1.0.0 bundle](https://github.com/SpazXtech/21-Theme-/raw/refs/tags/v1.0.0/android21-majin-theme.tar.gz), or visit the [v1.0.0 release page](https://github.com/SpazXtech/21-Theme-/releases/tag/v1.0.0).
